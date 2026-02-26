@@ -1,0 +1,65 @@
+{
+  "count_per_category": {
+    "Rent / Price Increase / Value": 300,
+    "Other / Not Stated": 76
+  },
+  "top_20_keywords_per_category": {
+    "Rent / Price Increase / Value": [
+      "lease",
+      "rent",
+      "renewing",
+      "renewing lease",
+      "just",
+      "increase",
+      "rent increase",
+      "elise",
+      "honestly",
+      "high",
+      "maintenance",
+      "lease rent",
+      "thanks",
+      "renewal",
+      "hi",
+      "ve",
+      "month",
+      "right",
+      "increase just",
+      "12"
+    ],
+    "Relocation / Commute / Job Change": [],
+    "Home Purchase / Different Housing": [],
+    "Unit Condition / Maintenance Issues": [],
+    "Management / Service Experience": [],
+    "Noise / Neighbors / Safety": [],
+    "Amenities / Property Fit": [],
+    "Life Changes (family/roommates)": [],
+    "Financial Hardship (non-rent-specific)": [],
+    "Other / Not Stated": [
+      "renewing",
+      "renewing lease",
+      "lease",
+      "thank",
+      "won",
+      "won renewing",
+      "elise",
+      "details",
+      "12",
+      "month",
+      "12 month",
+      "thanks",
+      "details 12",
+      "renewal",
+      "reaching",
+      "thank renewing",
+      "hi",
+      "month renewal",
+      "hi elise",
+      "elise renewing"
+    ]
+  },
+  "macro_f1_val": 0.6029556650246305,
+  "avg_mh_count_last_90d_by_reason_category": {
+    "Other / Not Stated": 0.7763157894736842,
+    "Rent / Price Increase / Value": 0.6633333333333333
+  }
+}

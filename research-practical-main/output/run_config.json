@@ -1,0 +1,14 @@
+{
+  "task": "task_2",
+  "output_dir": "/Users/amoghvp/Documents/research-practical-main/output",
+  "threshold": 0.5,
+  "task_1_config": {
+    "task": "task_1",
+    "conversations_train_json": "/Users/amoghvp/Documents/research-practical-main/data/conversations_train.json",
+    "conversations_test_json": "/Users/amoghvp/Documents/research-practical-main/data/conversations_test.json",
+    "db_path": "/Users/amoghvp/Documents/research-practical-main/data/resident_database.db",
+    "output_dir": "/Users/amoghvp/Documents/research-practical-main/output",
+    "seed": 42,
+    "text_mode": "full"
+  }
+}
